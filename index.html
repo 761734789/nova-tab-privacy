@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Tab · 隐私政策</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+      background: #0a0f1a;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.8;
+      padding: 48px 24px 80px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .logo {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 48px;
+    }
+    .logo-mark {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; font-weight: 800; color: #fff;
+    }
+    .logo-name { font-size: 20px; font-weight: 700; color: #fff; }
+    h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+    .meta { color: rgba(255,255,255,0.35); font-size: 13px; margin-bottom: 40px; }
+    h2 {
+      font-size: 16px; font-weight: 600; color: #fff;
+      margin: 36px 0 12px;
+      padding-left: 12px;
+      border-left: 3px solid #8B5CF6;
+    }
+    p { margin-bottom: 12px; color: rgba(255,255,255,0.72); font-size: 15px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; color: rgba(255,255,255,0.72); font-size: 15px; }
+    .highlight {
+      background: rgba(139,92,246,0.12);
+      border: 1px solid rgba(139,92,246,0.25);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .highlight p { margin: 0; color: rgba(255,255,255,0.85); }
+    a { color: #8B5CF6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 32px 0; }
+    .footer { color: rgba(255,255,255,0.25); font-size: 13px; margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="logo">
+      <div class="logo-mark">N</div>
+      <span class="logo-name">Nova Tab</span>
+    </div>
+
+    <h1>隐私政策</h1>
+    <p class="meta">最后更新：2025年2月 &nbsp;·&nbsp; 适用版本：1.0.0 及以上</p>
+
+    <div class="highlight">
+      <p>⚡ 简短版本：Nova Tab 不收集、不上传任何个人数据。所有数据保存在你自己的浏览器本地存储中，我们无法访问。</p>
+    </div>
+
+    <h2>我们收集哪些数据</h2>
+    <p>Nova Tab <strong>不收集任何个人信息</strong>。扩展本身没有服务器，没有账号系统，没有数据上传。</p>
+    <p>以下数据<strong>仅保存在你的设备本地</strong>，我们无法读取：</p>
+    <ul>
+      <li>你添加的快捷方式网站和分类</li>
+      <li>待办事项列表</li>
+      <li>偏好设置（壁纸、搜索引擎、组件显示等）</li>
+      <li>天气数据缓存（定位信息不会离开你的设备）</li>
+      <li>AI 搜索每日使用次数计数</li>
+    </ul>
+
+    <h2>第三方服务</h2>
+    <p>Nova Tab 在以下情况下会与第三方服务通信：</p>
+    <ul>
+      <li>
+        <strong>Google Gemini API</strong>：当你使用 AI 搜索功能时，你的搜索词会发送给 Google Gemini API 以生成回答。
+        请参阅 <a href="https://policies.google.com/privacy" target="_blank">Google 隐私政策</a>。
+      </li>
+      <li>
+        <strong>天气数据</strong>：使用 <a href="https://open-meteo.com" target="_blank">Open-Meteo</a>（开源免费天气 API）获取天气，会发送你的地理坐标（经纬度）。Open-Meteo 不记录个人信息。
+      </li>
+      <li>
+        <strong>IP 定位</strong>：若 GPS 定位不可用，会请求 ipapi.co 获取大致城市位置用于天气显示。
+      </li>
+      <li>
+        <strong>网站图标</strong>：通过 Google Favicon 服务或网站本身获取网站图标，会暴露你添加了哪些网站。
+      </li>
+      <li>
+        <strong>壁纸</strong>：默认壁纸从 Unsplash 加载，Unsplash 可能记录访问日志。
+      </li>
+    </ul>
+
+    <h2>位置信息</h2>
+    <p>仅在你开启天气组件时，Nova Tab 会请求浏览器地理位置权限，用于获取本地天气数据。位置信息不会被存储或上传，仅用于即时天气查询。</p>
+
+    <h2>AI 搜索使用限制</h2>
+    <p>为防止 API 滥用，Nova Tab 对每位用户的 AI 搜索次数设有每日上限（默认 30 次），计数保存在本地，不与任何服务器同步。</p>
+
+    <h2>儿童隐私</h2>
+    <p>Nova Tab 不面向 13 岁以下儿童，也不会故意收集儿童的任何信息。</p>
+
+    <h2>政策变更</h2>
+    <p>若本隐私政策有重大变更，我们会在 Chrome Web Store 更新说明中注明。你可以随时在扩展设置页面找到本页链接。</p>
+
+    <h2>联系我们</h2>
+    <p>如有任何问题，请通过 Chrome Web Store 的开发者联系方式与我们联系。</p>
+
+    <hr class="divider" />
+    <p class="footer">Nova Tab &copy; 2025 &nbsp;·&nbsp; 本政策适用于 Chrome Web Store 上发布的 Nova Tab 扩展</p>
+
+  </div>
+</body>
+</html>
